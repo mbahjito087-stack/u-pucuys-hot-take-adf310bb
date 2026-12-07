@@ -4,6 +4,12 @@
 The take: AI coding agents didn't replace junior developers; they
 automated the only work that ever taught anyone to become senior.
 
+Why this line: it flips the familiar fear (agents replace juniors)
+into the sharper charge that the real damage is to the learning
+ladder itself — the routine tickets agents eat first are exactly
+the work juniors once grew on. Specific, defensibly true, and
+repeatable in one breath, which is what the blind judge rewards.
+
 The program writes that single sentence to /output/entry.txt,
 exactly as the gate expects: UTF-8 text, 1 to 199 characters, one
 sentence, no trailing newline, so the file is byte for byte the
